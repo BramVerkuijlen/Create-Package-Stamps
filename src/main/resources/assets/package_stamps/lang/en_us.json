@@ -1,0 +1,13 @@
+{
+  "itemGroup.package_stamps": "Example Mod Tab",
+  "block.package_stamps.example_block": "Example Block",
+  "item.package_stamps.example_item": "Example Item",
+
+  "package_stamps.configuration.title": "Create:Package Stamps Configs",
+  "package_stamps.configuration.section.package_stamps.common.toml": "Create:Package Stamps Configs",
+  "package_stamps.configuration.section.package_stamps.common.toml.title": "Create:Package Stamps Configs",
+  "package_stamps.configuration.items": "Item List",
+  "package_stamps.configuration.logDirtBlock": "Log Dirt Block",
+  "package_stamps.configuration.magicNumberIntroduction": "Magic Number Text",
+  "package_stamps.configuration.magicNumber": "Magic Number"
+}
